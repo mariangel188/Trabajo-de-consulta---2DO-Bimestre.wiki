@@ -1,43 +1,36 @@
 1. Realice una consulta sobre la programación reactiva
 
 La programación reactiva es un paradigma enfocado en el trabajo con flujos de datos finitos o infinitos de manera asincronica y permite que estos datos se propaguen generando cambios en la aplicación, la programación reactiva esta relacionada con el _patrón de diseño Observer_.
-Al utilizar la _programación asíncrona _su idea es disminuir el uso ineficiente de recursos usando unos que de lo contrario estarían inactivos ya que permanecen a la espera de actividad de algún componente.
+
+Al utilizar la _programación asíncrona_ su idea es disminuir el uso ineficiente de recursos usando unos que de lo contrario estarían inactivos ya que permanecen a la espera de actividad de algún componente.
 
  **Manifiesto Reactivo**
 
-Los sistemas construidos como sistemas reactivos son más flexibles, débilmente acoplados y escalables.Esto los hace más fáciles de desarrollar y susceptibles de cambio.Son mucho más tolerantes con el fracaso y, cuando éste ocurre, lo afrontan con elegancia en lugar de desastre. Los sistemas reactivos son altamente receptivos y brindan a los usuarios comentarios interactivos efectivos.
+Es un conjunto de directrices y principios, su objetivo principal es guiar el diseño y desarrollo de sistemas y así estas directrices tienen como objetivo garantizar que los sistemas sean capaces de adaptarse adecuadamente a los desafíos y variaciones que presentan las situaciones cambiantes.
 
 Entre los manifiestos reactivos tenemos:
  
-Los _responsivos_ el cual responde a tiempo en la medida, tambien la capacidad de respuesta es la piedra angular de la usabilidad y la utilidad, esto significa que los problemas pueden detectarse rapidamente y abordarse de una manera efectiva. Estos manifiestos se centran en proporcionar tiempos de respuesta rapidos y estableciendo límites superiores confiables para que nos brinden una calidad de servicio constante.
-----------------------------------------------------------------------------------------
-Los responsivos aseguran la calidad del servicio cumpliendo unos tiempos de respuesta establecidos.
-----------------------------------------------------------------------------------------
-Los _resilientes_ en donde este permanece responsivo frente a fallos, esto se aplica no solo a los sistemas de alta disponibilidad sino que a cualquier sistema que no sea resiliente que dejará de ser responsivo después de un fallo, esta  resiliencia se alcanza con replicación, contención, aislamiento y delegación y los fallos son manejados dentro de cada componente y aisla cada componente de los demás y asegura que cualquier parte del sistema pueda fallar y recuperarse sin comprometer el sistema como un todo.
-----------------------------------------------------------------------------------------
-Los resilientes se mantienen responsivos incluso cuando se enfrentan a situaciones de error.
-----------------------------------------------------------------------------------------
-Los _elásticos_ en este manifiesto se mantiene responsivo bajo variaciones en la carga de trabajo, estos pueden reaccionar a cambios en la frecuencia de peticiones y asi puede incrementar o reducir los recursos asignados para servir dichas peticiones.Estos tambien soportan algoritmos de escalado predictivos así como Reactivos que al proporcionar relevantes medidas de rendimiento en tiempo real.
-----------------------------------------------------------------------------------------
-Los elásticos se mantienen responsivos incluso ante aumentos en la carga de trabajo.
-----------------------------------------------------------------------------------------
-Los _orientados a mensajes_ se confían en el intercambio de mensajes asíncrono para asi establecer las fronteras entre componentes, lo que asegura bajo acoplamiento, aislamiento y transparencia de ubicación. Estas fronteras también proporcionan los medios para delegar fallos como mensajes. El uso del intercambio de mensajes explícito posibilita la gestión de la carga, la elasticidad, y el control de flujo, gracias al modelado y monitorización de las colas de mensajes en el sistema. La comunicación No-bloqueante permite a los destinatarios consumir recursos sólo mientras estén activos, llevando a una menor sobrecarga del sistema.
-----------------------------------------------------------------------------------------
-Los orientados a mensajes minimizan el acoplamiento entre componentes al establecer interacciones basadas en el intercambio de mensajes de menera asíncrona.
-----------------------------------------------------------------------------------------
+* _Los responsivos_ que responden de manera oportuna y la capacidad de respuesta es la piedra angular de la usabilidad y la utilidad, lo que significa que los problemas se pueden detectar rapidamente y resolver de manera efectiva.
+
+* _Los resilientes_ se diseñan para manejar fallos sin afectar su operación general. Esta capacidad no solo es vital para sistemas de alta disponibilidad, sino para cualquier sistema que pueda experimentar fallos. La resiliencia se logra mediante técnicas como replicación, delegación y permite que partes individuales fallen y se recuperen sin dañar el sistema completo.
+
+* _Los elásticos_ siguen respondiendo a las variaciones de la carga de trabajo y pueden reaccionar a los cambios en la frecuencia de las solicitudes y, por lo tanto, pueden aumentar o disminuir los recursos para  esas solicitudes. También admiten algoritmos de escalamiento predictivos y reactivos que brindan relevancia en tiempo real y medidas de desempeño.
+
+* _Los orientados a mensajes_ se basan en el intercambio de mensajes asincrónicos para establecer límites entre componentes, lo que garantiza un bajo acoplamiento y aislamiento de ubicación. El uso del intercambio explícito de mensajes permite la gestión de carga, la elasticidad y el control de flujo gracias al modelado y seguimiento de las colas de mensajes en el sistema
+
 **Patrón Observer**
 
-Nos permite observar los cambios que se producen por un objeto y asi de esta forma cada cambio que afecte el estado del objecto va a lanzar una notificación a los observadores, a esto se le conoce como publicador-suscriptor, Observer es uno de los diseños mas utilizados en las interfaces gráficas de usuario ya que nos permite desacoplar al componente gráfico de la acción a realizar
+Nos permite observar los cambios que ocurren en un objeto y asi  cualquier modificación que afecte su estado activa una notificación a los observadores. Esto se conoce como publicador-suscriptor. El patrón Observer es utilizado en interfaces gráficas de usuario ya que permite desacoplar el componente gráfico de la acción a realizar.
  
 Tenemos: 
 
-_IObservable_ en donde el interface que se deben de implementar todos los objetos que quieren ser observados, en ella se definen los métodos mínimos que se deben implementar.
+* _IObservable_ en donde el interface que se deben de implementar todos los objetos que quieren ser observados, en ella se definen los métodos mínimos que se deben implementar.
 
-_ConcreteObservable_ es la clase que desea ser observada, esta implementa IObservable y debe implementar sus métodos.
+* _ConcreteObservable_ es la clase que desea ser observada, esta implementa IObservable y debe implementar sus métodos.
 
-_IObserver_ son los interfaces que deben implementar todos los objetos que desean observar los cambios de IObservable.
+* _IObserver_ son los interfaces que deben implementar todos los objetos que desean observar los cambios de IObservable.
 
-_ConcreteObserver_ es la clase concreta que está atenta de los cambios de IObserver, esta clase hereda de IObserver y debe de implementar sus métodos.
+* _ConcreteObserver_ es la clase concreta que está atenta de los cambios de IObserver, esta clase hereda de IObserver y debe de implementar sus métodos.
 
 **Ventajas / Desventajas de la programación reactiva**
 
