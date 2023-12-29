@@ -1,6 +1,7 @@
 1. Realice una consulta sobre la programación reactiva
 
-La programación reactiva es un paradigma enfocado en el trabajo con flujos de datos finitos o infinitos de manera asincronica.  
+La programación reactiva es un paradigma enfocado en el trabajo con flujos de datos finitos o infinitos de manera asincronica y permite que estos datos se propaguen generando cambios en la aplicación, la programación reactiva esta relacionada con el _patrón de diseño Observer_.
+Al utilizar la _programación asíncrona _su idea es disminuir el uso ineficiente de recursos usando unos que de lo contrario estarían inactivos ya que permanecen a la espera de actividad de algún componente.
 
  **Manifiesto Reactivo**
 
