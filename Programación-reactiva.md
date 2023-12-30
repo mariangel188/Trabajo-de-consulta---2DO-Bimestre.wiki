@@ -1,4 +1,4 @@
-1. Realice una consulta sobre la programación reactiva
+`Consulta sobre la programación reactiva`
 
 La programación reactiva es un paradigma enfocado en el trabajo con flujos de datos finitos o infinitos de manera asincronica y permite que estos datos se propaguen generando cambios en la aplicación, la programación reactiva esta relacionada con el _patrón de diseño Observer_.
 
@@ -24,42 +24,54 @@ Nos permite observar los cambios que ocurren en un objeto y asi  cualquier modif
  
 Tenemos: 
 
-* _IObservable_ en donde el interface que se deben de implementar todos los objetos que quieren ser observados, en ella se definen los métodos mínimos que se deben implementar.
+* _IObservable_ es la interfaz que se debe implementar para que todos los objetos sean observados y define los métodos mínimos que se deben implementar.
 
-* _ConcreteObservable_ es la clase que desea ser observada, esta implementa IObservable y debe implementar sus métodos.
+* _ConcreteObservable_ es la clase que quiere ser observada e implementa el IObservable y necesita implementar sus métodos.
 
-* _IObserver_ son los interfaces que deben implementar todos los objetos que desean observar los cambios de IObservable.
+* _IObserver_ son las interfaces que deben implementar todos los objetos que quieran observar los cambios de IObservable.
 
-* _ConcreteObserver_ es la clase concreta que está atenta de los cambios de IObserver, esta clase hereda de IObserver y debe de implementar sus métodos.
+* _ConcreteObserver_ es la clase que actúa como un observador de un objeto en específico y al implementar la interfaz IObserver esta puede recibir y responder a notificaciones sobre cambios en ese objeto IObservable.
 
 **Ventajas / Desventajas de la programación reactiva**
 
-_Ventajas de la programación reactiva_
+**_Ventajas de la programación reactiva_**
 
-* Mejora la escalabilidad,en donde aprovecha los recursos de una forma eficiente y puede escalar facilmente para manejar un gran numero de solicitudes.
-* Tiene alta disponibilidad, la programación se diseña para asegurar que los sistemas esten disponibles durante los periodos de alta demanda
-* Mejora la eficiencia, se diseña de tal manera que no se desperdicien recursos y mejora la eficiencia y reduce los costos de computación.
-* Mejora el rendimiento, se utiliza para minimizar el tiempo de respuesta y mejorar el rendimiento de la aplicación y asi permite que la aplicación responda rapidamente a las solicitudes del usuario
+* _Mejora la escalabilidad_ al utilizar los recursos de una manera eficiente y permite un facil escalamiento para manejar una gran cantidad de solicitudes.
+* _Tiene alta disponibilidad_, la programación tiene como objetivo garantizar que los sistemas esten disponibles durante momentos de alta demanda.
+* _Mejora la eficiencia_, esta diseñado para no desperdiciar recursos, mejora la eficiencia y reduce los costos informáticos.
+* _Mejora el rendimiento_, se utiliza para minimizar el tiempo de respuesta y mejorar el rendimiento de la aplicación. Esto permite que la aplicación responda rápidamente a las solicitudes del usuario.
 
-_Desventajas de la programación reactiva_
+**_Desventajas de la programación reactiva_**
 
-* Mayor complejidad, los desarrolladores deben tener una compresión más profunda de la programación y asi utilizarla de una forma eficaz y asi tambien los errores pueden ser mas dificiles de diagnosticar y corregir.
-* Falta de soporte, los desarrolladores pueden tener difilcultades para encontar una amplia gama de documentación y recursos útiles si necesitan ayuda para construir aplicaciones.
-* Mayor curva de aprendizaje, los desarrolladores pueden necesitar más tiempo aprendiendo y practicando los conceptos básicos antes de poder comenzar a escribir código.
+* _Mayor complejidad_, los desarrolladores deben tener una compresión más profunda de la programación y por lo tanto utilizarla de manera efectiva por lo que los errores también pueden ser mas difíciles de diagnosticar y corregir.
+* _Falta de soporte_, los desarrolladores pueden tener difilcultades para encontrar una amplia gama de documentación y recursos útiles si necesitan ayuda para crear aplicaciones.
+* _Mayor curva de aprendizaje_,  es posible que los desarrolladores necesiten más tiempo para aprender y practicar los conceptos básicos antes de poder comenzar a escribir código.
 
 **Frameworks reactivos**
+
 Cada framework se llama de una forma distinta y son un conjunto de hilos donde se van a ejecutar las operaciones.
-_RxJava_ es una de las librerias con mas interes, ya que tiene sistemas que funcionan de forma asíncrona y necesitan poder gestionar flujos de información conplejos. 
+
+ReactiveX es un conjunto de herramientas que permiten que la programación imperativa opere en secuencia de que si los datos independientes son síncronos o asíncronos.
+
+Algunos lenguajes que poseen una librerìa que se basa en reactiveX son:
+
+_RxJava_  para Java
+_RxJS_ para JavaScript
+_RxScala_ para Scala
+_RxPY_ para Python
+
+**Operadores de la programación reactiva**
+
+Operador de creación 
+Operador de transformación
+Operador de
+Operador de
 
 
-_Para Java se utiliza el project reactor_ , su principal ventaja es que al ser parte de pivotal ha sido elegida como fundación del futuro Spring 5 WebFlux Framework.
-_Para JavaScript se utiliza el_,
-_Para Scala se utiliza Akka_, 
 
 
-averiguar cuales son los frameworks de la prog reactiva, tratar de buscar los
-que sean mas utilizados, sin tomar en cuenta el lenguaje.
-Operadores, que nos permitan realizar la prog. reactiva.
+
+
 
 *Adjuntar bibliografias y normas APA*
 *Se puede agregar información que a nuestro parecer pueda ser de relevancia*
