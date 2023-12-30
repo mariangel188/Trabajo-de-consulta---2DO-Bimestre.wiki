@@ -55,26 +55,33 @@ ReactiveX es un conjunto de herramientas que permiten que la programación imper
 
 Algunos lenguajes que poseen una librerìa que se basa en reactiveX son:
 
-_RxJava_  para Java
-_RxJS_ para JavaScript
-_RxScala_ para Scala
-_RxPY_ para Python
+* _RxJava_  para Java
+
+* _RxJS_ para JavaScript
+
+* _RxScala_ para Scala
+
+* _RxPY_ para Python
 
 **Operadores de la programación reactiva**
 
-Operador de creación 
-Operador de transformación
-Operador de
-Operador de
+* Operador de creación - create(), of(), from()
 
+* Operador de transformación - map()
 
+* Operador de filtrado -  filter()
 
+* Operador de combinación - merge()
 
+* Operador de multidifusión - do(), multicast()
 
+* Operador de manejo de errores - catch()
 
+* Operador de utilidad - toPromise(), toArray()
 
-*Adjuntar bibliografias y normas APA*
-*Se puede agregar información que a nuestro parecer pueda ser de relevancia*
+* Operadores condicionales - find()
+
+* Operadores  matemáticos - count() // revisar los operadores
 
 Algunas de las aplicaciones que utilizan la programación reactiva son: 
 * Netflix
