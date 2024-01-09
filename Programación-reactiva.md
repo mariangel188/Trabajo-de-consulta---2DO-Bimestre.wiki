@@ -64,26 +64,17 @@ Algunos lenguajes que poseen una librerìa que se basa en reactiveX son:
 * _RxPY_ para Python
 
 **Operadores de la programación reactiva**
+* Creación de Flujos: just()
 
-* Operador de creación - create(), of(), from()
+* Transformación: map()
 
-* Operador de transformación - map()
+* Filtrado: filter()
 
-* Operador de filtrado -  filter()
+* Combinación: merge()
+ 
+* Control de errores: onErrorResumeNext()
 
-* Operador de combinación - merge()
-
-* Operador de multidifusión - do(), multicast()
-
-* Operador de manejo de errores - catch()
-
-* Operador de utilidad - toPromise(), toArray()
-
-* Operadores condicionales - find()
-
-* Operadores  matemáticos - count() // revisar los operadores
-
-Algunas de las aplicaciones que utilizan la programación reactiva son: 
+**Algunas de las aplicaciones que utilizan la programación reactiva son:**
 * Netflix
 * Soundcloud
 * Microsoft
