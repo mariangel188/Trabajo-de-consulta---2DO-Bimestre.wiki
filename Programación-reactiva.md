@@ -83,5 +83,7 @@ Algunos lenguajes que poseen una librerìa que se basa en reactiveX son:
 
 2. Elabore un ejemplo sencillo en donde de use programación Reactiva.
 
+![image](https://github.com/mariangel188/Trabajo-de-consulta---2DO-Bimestre/assets/131389681/1a7d68ea-a4e0-4e1c-8346-1a2197a93690)
+![Screenshot 2024-02-03 172602](https://github.com/mariangel188/Trabajo-de-consulta---2DO-Bimestre/assets/131389681/abc7f39f-ab87-4b66-9fc0-f1686fc4deb7)
 
 ***
